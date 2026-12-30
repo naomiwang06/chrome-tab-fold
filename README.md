@@ -32,9 +32,9 @@
 幫我安裝這個 skill：https://github.com/naomiwang06/chrome-tab-fold
 ```
 
-或下載 [chrome-tab-fold.zip](https://github.com/naomiwang06/chrome-tab-fold/releases/latest/download/chrome-tab-fold.zip)，把 zip 交給 Claude，說「幫我安裝這個 skill」。
+或下載 [skill 的 zip 檔](https://github.com/naomiwang06/chrome-tab-fold/archive/refs/heads/main.zip)，把 zip 交給 Claude，說「幫我安裝這個 skill」。
 
-想自己放的話，解壓縮後把 `chrome-tab-fold` 資料夾放到：
+想自己放的話，解壓縮後把資料夾名稱從 `chrome-tab-fold-main` 改成 `chrome-tab-fold`，再放到：
 
 - Windows：`C:\Users\你的名字\.claude\skills\`
 - Mac：`~/.claude/skills/`
